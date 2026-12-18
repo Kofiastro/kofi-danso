@@ -195,10 +195,10 @@ export default function HomelabPage() {
             router and the VMs.
           </p>
           <ImageFrame
-            src='/homelab-proxmox.png'
-            alt='Proxmox VE dashboard showing four virtual machines before OPNsense was added'
-            width={1334}
-            height={684}
+            src='/homelab-proxmox-dashboard.png'
+            alt='Proxmox VE dashboard showing the homelab virtual machines and node resources'
+            width={1711}
+            height={768}
             label='Proxmox VE'
             className='mt-6'
           />
